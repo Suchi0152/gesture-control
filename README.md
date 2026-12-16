@@ -1,6 +1,6 @@
 # Gesture Control Presenter 🎮🖐️
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-MediaPipe-blue?style=for-the-badge)](https://google-ai-edge.github.io/mediapipe-samples-web/#/vision/hand_landmarker)
+[![Run Locally](https://img.shields.io/badge/Run-Locally-green?style=for-the-badge)](https://github.com/Suchi0152/gesture-control#-run-the-app)
 
 Control your Google Slides presentations using hand gestures through your laptop camera using Computer Vision and AI.
 
@@ -216,19 +216,11 @@ Use this project during:
 
 ---
 
-# 🌐 Live Demo
+# 📸 Demo
 
-View the public project repository:
+This is a local desktop application that uses your laptop webcam and sends keyboard controls to Google Slides. A browser-hosted live demo is not currently included because the app uses OpenCV webcam access and PyAutoGUI desktop automation.
 
-[**Open Gesture Control on GitHub**](https://github.com/Suchi0152/gesture-control)
-
-Try the live MediaPipe hand-landmarking demo in your browser:
-
-[**Open the Live MediaPipe Hand Tracking Demo**](https://google-ai-edge.github.io/mediapipe-samples-web/#/vision/hand_landmarker)
-
-Learn more about the technology used in this project:
-
-[MediaPipe Hand Landmarker Guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)
+[**View the public Gesture Control repository**](https://github.com/Suchi0152/gesture-control)
 
 ---
 
