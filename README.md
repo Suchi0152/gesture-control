@@ -224,9 +224,13 @@ This is a local desktop application that uses your laptop webcam and sends keybo
 
 ---
 
-# 👥 Contributors
+## Contributors
 
-* [**Suchi0152**](https://github.com/Suchi0152)
+<a href="https://github.com/Suchi0152">
+  <img src="https://github.com/Suchi0152.png" width="100" alt="Suchi0152" />
+</a>
+
+[**Suchi0152**](https://github.com/Suchi0152)
 
 ---
 
