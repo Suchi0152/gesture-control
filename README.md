@@ -224,6 +224,12 @@ This is a local desktop application that uses your laptop webcam and sends keybo
 
 ---
 
+# 👥 Contributors
+
+* [**Suchi0152**](https://github.com/Suchi0152)
+
+---
+
 # 👨‍💻 Built With AI + Computer Vision
 
 A futuristic interaction system powered by hand tracking and real-time gesture recognition.
